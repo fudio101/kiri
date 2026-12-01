@@ -13,6 +13,12 @@ A log of every merged bug fix in Kiri, newest first, together with any later bug
 
 ## Fixes
 
+### #1094 Guest kernel: mount block devices that are open for writing, so mount -o loop works (unreleased)
+- Fixes: #1056 Guest kernel: mount -o loop fails with EBUSY (CONFIG_BLK_DEV_WRITE_MOUNTED is off)
+- Caused: none known
+- Caused by: -
+- Check: `guest-kernel-write-mounted`, `tests/e2e.sh`
+
 ### #1029 Guest kernel: repair unfinished L4 checksums on unflagged virtio-net RX frames (unreleased)
 - Fixes: #1029 macOS: containers can't reach another VM on the same Mac: its TCP replies arrive with unfinished checksums and are dropped
 - Caused: none known
